@@ -4,7 +4,7 @@
     {
       "name": "calling/active-call",
       "toggles": {},
-      "hash": "1b8fcd2116e44b68d401b97036a326fa6a8fdeeaddad5e982a9b16e01946af69",
+      "hash": "3c6c810bebc30243debc5a4466fbc59956f9b9d2658e941ea28203c9d133a04a",
       "image": "calling/active-call.png"
     },
     {
@@ -22,49 +22,49 @@
     {
       "name": "calling/call-review",
       "toggles": {},
-      "hash": "9ad1aee973975a6f8ce292731412a8b79592a78194a0c0fdd9922ee75a993343",
+      "hash": "89f371ee139fbcebe3199de787d6fbdd2998ad1959e3270b6beab8e84ee4d17b",
       "image": "calling/call-review.png"
     },
     {
       "name": "calling/dark-active-call",
       "toggles": {},
-      "hash": "d4d3eea965339631270de041dc6df4373f7a0272cc315910261ec0f67f033125",
+      "hash": "9dee77565a9bd1129bb35a78af1744a3d3f11cd89107136cadbf8de0ccc22691",
       "image": "calling/dark-active-call.png"
     },
     {
       "name": "calling/dark-audio",
       "toggles": {},
-      "hash": "30d9ce070b2d1461e69cba00913ffdbd21cc166154afb0084b8de14b4122611a",
+      "hash": "92c88d21ebb3750e21fae469cf231fbb5ed453e334d3532c6fb36f4bffb8ee37",
       "image": "calling/dark-audio.png"
     },
     {
       "name": "calling/dark-call-review",
       "toggles": {},
-      "hash": "3114bb169d58b1ff705b28c8102f904dd7b080349e620dce317a2a9d3e0fb006",
+      "hash": "a22a6ebc1690dc726971e64aaed07916e59f9db9e1f20fa55525e6370025b09f",
       "image": "calling/dark-call-review.png"
     },
     {
       "name": "calling/dark-filters",
       "toggles": {},
-      "hash": "1d82bbd4ca84bc5f74edf0262a23072ce2683934e3d4226915a0d1e755f84e80",
+      "hash": "e9d8d01e11537c9c3b30b8f7de1e26a3de2f8df4af3882599773deece9cb34dc",
       "image": "calling/dark-filters.png"
     },
     {
       "name": "calling/dark-incoming",
       "toggles": {},
-      "hash": "177c809ad3c1d484409162a13459df97a102d17601abb31127c796658b484eb9",
+      "hash": "89f7dd911db11fb711c5d96a1be52e6e121514ceb95da36188813881b88dcf01",
       "image": "calling/dark-incoming.png"
     },
     {
       "name": "calling/dark-messages-thread",
       "toggles": {},
-      "hash": "7c1044683e717c00bc8acf6424e990eaeba61b9a850790ac286862bad30153fe",
+      "hash": "8e7d34b25d1d54c43f99bfb5187bf96bcd85c03de09dd5bf9999089e56adb49c",
       "image": "calling/dark-messages-thread.png"
     },
     {
       "name": "calling/dark-new-call",
       "toggles": {},
-      "hash": "75b9307d6d3d7e3da6c38c1a76c92881d176b06332da4fac36b7c54d851e6ae4",
+      "hash": "1b0eaabc5fc22d71ab9c18a3aecdb45f0f968df51412ce495b46581feda386dd",
       "image": "calling/dark-new-call.png"
     },
     {
@@ -82,43 +82,43 @@
     {
       "name": "calling/dark-voicemail",
       "toggles": {},
-      "hash": "73af23ab0eb7cd4ade693d1f67e3d1eab2b39f571ffa5f4de84466e69e5ac3ae",
+      "hash": "556db5b6c7cacd90ad4de974f6329c8a890cb86ea39e2cc4fb812041f5866c14",
       "image": "calling/dark-voicemail.png"
     },
     {
       "name": "calling/documents",
       "toggles": {},
-      "hash": "4805e89dc6f2938bd0c2db801d85edf85133c0d5ef3985e01679a2023ff6957c",
+      "hash": "361af3c096f81825407b6b739ed4d5f75733d1e66c5bd4fc4cebc34a5287ee02",
       "image": "calling/documents.png"
     },
     {
       "name": "calling/handoff-review",
       "toggles": {},
-      "hash": "e63d396384369b09a842c91ff64a91e403a68bb2dc75c8e2fce98eceea89d4e3",
+      "hash": "2acce8f6da39cc602c102d7aad5e7a46281af698520de6e11995fd905ecb788a",
       "image": "calling/handoff-review.png"
     },
     {
       "name": "calling/history-filters",
       "toggles": {},
-      "hash": "92d525f4ada5fc2deddc552cd2cc2732753817e7bf5432e32f4973c72279dd73",
+      "hash": "04804466c43cc14f444c7ad7b34aed0c7cdba827001e49916cc8659b912c68e9",
       "image": "calling/history-filters.png"
     },
     {
       "name": "calling/incoming",
       "toggles": {},
-      "hash": "17a99a283d8981402dde5fcbcea25a16ce4584deae4915a789964fa757fba460",
+      "hash": "c4c367eaed6e3fd1a58b139dfca80f15eee9d60f7349f6dec697244fff0845e5",
       "image": "calling/incoming.png"
     },
     {
       "name": "calling/messages-inbox",
       "toggles": {},
-      "hash": "fbcc939a8b001be44a08ec48086cbbb0ea1e712e4a7ab22833de31a80d549c82",
+      "hash": "cf6ef434bb9587f0eefd8b858240ef9c86dbddad8f8aa2605d799c4e3b7edfcd",
       "image": "calling/messages-inbox.png"
     },
     {
       "name": "calling/messages-thread",
       "toggles": {},
-      "hash": "21973bf039aadf76958f6ae68a0d77f69d495313763774b19308be34074202af",
+      "hash": "6b039555003708e204ab3db57e22989cbbcecd7ea5ebe10bb7988842fab6d486",
       "image": "calling/messages-thread.png"
     },
     {
@@ -136,19 +136,19 @@
     {
       "name": "calling/new-call-keypad",
       "toggles": {},
-      "hash": "00e31da2fcbbe714597f2dc5b6fb43a929363c9e2140e13d25a9d8ef33ccecc8",
+      "hash": "3678e0d0c27d372149786643aa5c237b47b17008a30381af24dd5b7125f1414b",
       "image": "calling/new-call-keypad.png"
     },
     {
       "name": "calling/new-call-team",
       "toggles": {},
-      "hash": "d8e9b9042cf2cf4758bfb5b30c714d3ef752ad5776a2ad1f9d3e176b69e3535f",
+      "hash": "d2a46b1102fdc998b684e3041ac99b628b6f0b7a5881d07387ce773f4da4f375",
       "image": "calling/new-call-team.png"
     },
     {
       "name": "calling/post-call",
       "toggles": {},
-      "hash": "6634db7578ea39225eadf3d6712d22eff8e685dfc5bc12e645837fa3023fd052",
+      "hash": "aac9adf65a210f6a59c0e1c8170cbc2b47993925d958528ecab2106a81eca6e0",
       "image": "calling/post-call.png"
     },
     {
@@ -166,13 +166,13 @@
     {
       "name": "calling/voicemail",
       "toggles": {},
-      "hash": "f51517017dd9bc85ad6ae5a36a7e779d9e3ad4edbd1eab3308d00c9dc906f7f8",
+      "hash": "272be6cd01a1ceecdf7f3f6ada91c3393e50b4b3e69bda0d10c4e5741bfecf64",
       "image": "calling/voicemail.png"
     },
     {
       "name": "calling/workspace",
       "toggles": {},
-      "hash": "0025e44aeeb312b7148427c2f51365a109f745f60c17606c297873ecb51158ee",
+      "hash": "d1ed661ddb199cbea33cc9b65005dc86ccf3fad84a54c64eed77624f2242d793",
       "image": "calling/workspace.png"
     }
   ]
