@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "shots": [
+    {
+      "name": "campaign-dashboard/app",
+      "toggles": {},
+      "hash": "c35e658b0f7704dd83bbc9832eba53f0828d1ae2d1c4f08d2435926967c513f2",
+      "image": "campaign-dashboard/app.png"
+    },
+    {
+      "name": "campaign-dashboard/login",
+      "toggles": {},
+      "hash": "c35ec8480720f72f3d30b7ed6e9ac95eb191cef005b7ce2beade5586df8d804f",
+      "image": "campaign-dashboard/login.png"
+    }
+  ]
+}
