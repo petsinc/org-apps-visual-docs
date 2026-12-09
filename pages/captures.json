@@ -8,6 +8,12 @@
       "image": "pages/already-submitted.png"
     },
     {
+      "name": "pages/complaint",
+      "toggles": {},
+      "hash": "f7596f68f74e96251abead9ae198ce1272b69f2ee133d53811d6355b4873900a",
+      "image": "pages/complaint.png"
+    },
+    {
       "name": "pages/document",
       "toggles": {},
       "hash": "f384dcef2322e63701b763e765bde08036ed239fa899342013d80a143dff6d65",
