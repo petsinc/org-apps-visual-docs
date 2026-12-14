@@ -76,7 +76,7 @@
     {
       "name": "calling/dark-team",
       "toggles": {},
-      "hash": "5bec97979f4a6ea815ec32442f2592083de7b9af0ede51248a118fc16d4640c1",
+      "hash": "5d4b993d218819d0a653d8ee2f08256e595a461ed9c5362ed43ff72b9134dd6b",
       "image": "calling/dark-team.png"
     },
     {
@@ -160,7 +160,7 @@
     {
       "name": "calling/team-directory",
       "toggles": {},
-      "hash": "b51ad35bd59155dec99f8587152d3d3e1165f0c0aae2b3fb18e1fea16a2610e8",
+      "hash": "053bffc53d04c4f489984ab37b81604d87933d0c7623acee43ab6437e2e7cb9b",
       "image": "calling/team-directory.png"
     },
     {
