@@ -1,0 +1,179 @@
+{
+  "schema": 1,
+  "shots": [
+    {
+      "name": "calling/active-call",
+      "toggles": {},
+      "hash": "cac932c887f91814c7b962942a4f4d50a6ee417cb3484ea8e65a6f0bb1ae7f68",
+      "image": "calling/active-call.png"
+    },
+    {
+      "name": "calling/admin-billing",
+      "toggles": {},
+      "hash": "d3842bf9c1d19344d9a52c6fa95f3ca6aeb1f6ea3e52dd8d5b4c13ac14f9e8e9",
+      "image": "calling/admin-billing.png"
+    },
+    {
+      "name": "calling/admin-users",
+      "toggles": {},
+      "hash": "6b4778a672c5141e1986dd42a4b471a59eac7b42a5e36c0a7bb65fed8626f92e",
+      "image": "calling/admin-users.png"
+    },
+    {
+      "name": "calling/call-review",
+      "toggles": {},
+      "hash": "9bba17d47168b148b7214987535e21812e9575a87b289e8917a5ce8e038e62df",
+      "image": "calling/call-review.png"
+    },
+    {
+      "name": "calling/dark-active-call",
+      "toggles": {},
+      "hash": "2df3b4b9865d0330e15d4857d37ebc9d09ddeb1314976c5448087ccff3e03e23",
+      "image": "calling/dark-active-call.png"
+    },
+    {
+      "name": "calling/dark-audio",
+      "toggles": {},
+      "hash": "fe7dc7b132bf4831ebeab160e572c9452855853324b4fdc6ee6b6a6ce07e502c",
+      "image": "calling/dark-audio.png"
+    },
+    {
+      "name": "calling/dark-call-review",
+      "toggles": {},
+      "hash": "437dcfdda0eaa8aeb65c132581c1f25f9161b458b43186deb5c5d8ba48c197ea",
+      "image": "calling/dark-call-review.png"
+    },
+    {
+      "name": "calling/dark-filters",
+      "toggles": {},
+      "hash": "c5f0f59e43a7e087eb35e22ab19fc7c15de27eda5d888750230a0d9145d4e9c8",
+      "image": "calling/dark-filters.png"
+    },
+    {
+      "name": "calling/dark-incoming",
+      "toggles": {},
+      "hash": "e739d6b533ca82bd8bb627ee32205b901b94ee40c5b6de782358b76aa3cc767c",
+      "image": "calling/dark-incoming.png"
+    },
+    {
+      "name": "calling/dark-messages-thread",
+      "toggles": {},
+      "hash": "ed768cd37bdafdbde02fef26fcef137a263f29d10c7bd3fa272f4ddb9cc74ece",
+      "image": "calling/dark-messages-thread.png"
+    },
+    {
+      "name": "calling/dark-new-call",
+      "toggles": {},
+      "hash": "d58e666049090f09ea08a3abc4480d1091748c5114326ca66daff2a6481c8fd6",
+      "image": "calling/dark-new-call.png"
+    },
+    {
+      "name": "calling/dark-settings",
+      "toggles": {},
+      "hash": "54d78cf3aa8cc00d6658ca9c55592ffb38036de13e03fc37c75a5a817894df94",
+      "image": "calling/dark-settings.png"
+    },
+    {
+      "name": "calling/dark-team",
+      "toggles": {},
+      "hash": "5bec97979f4a6ea815ec32442f2592083de7b9af0ede51248a118fc16d4640c1",
+      "image": "calling/dark-team.png"
+    },
+    {
+      "name": "calling/dark-voicemail",
+      "toggles": {},
+      "hash": "8b88a2c605bcefe046aaceed7cc227ceb2526e7f28c5f55cb6b7548d6d7494a4",
+      "image": "calling/dark-voicemail.png"
+    },
+    {
+      "name": "calling/documents",
+      "toggles": {},
+      "hash": "4efff8132f9123dc2815805a91794e94a64fc4035405bbb12c89711cbcb45a6a",
+      "image": "calling/documents.png"
+    },
+    {
+      "name": "calling/handoff-review",
+      "toggles": {},
+      "hash": "8d5aa45bd37fe7fe2a89c97006316752d0f6a58657277ee3c47d1ce032b6aa9e",
+      "image": "calling/handoff-review.png"
+    },
+    {
+      "name": "calling/history-filters",
+      "toggles": {},
+      "hash": "bd06a5a1dabd21c04a656cf2cb7606cdc7b18332fab87b09438af97199a68587",
+      "image": "calling/history-filters.png"
+    },
+    {
+      "name": "calling/incoming",
+      "toggles": {},
+      "hash": "c28151e26f6d8cecc2935f193292fcfbe5c5dd200de67b4bf2f5c56d7c219cad",
+      "image": "calling/incoming.png"
+    },
+    {
+      "name": "calling/messages-inbox",
+      "toggles": {},
+      "hash": "746633012cbfcf2ec4e76d862bfea5cfda7a2dc3c1d750fc306e2e5dd8311d26",
+      "image": "calling/messages-inbox.png"
+    },
+    {
+      "name": "calling/messages-thread",
+      "toggles": {},
+      "hash": "b684bf33363877efc57f26196b245f318a9f1f1f50993f9094fab6e39123c70d",
+      "image": "calling/messages-thread.png"
+    },
+    {
+      "name": "calling/mobile",
+      "toggles": {},
+      "hash": "a60b042e7130bb1bb05ca89424eb447b0225e39f9efc260c775497b97f6e8e92",
+      "image": "calling/mobile.png"
+    },
+    {
+      "name": "calling/mobile-messages-thread",
+      "toggles": {},
+      "hash": "c66047a615ba469c97ddad93a79dc103b029b7341cf9a5f4e9d3da5d0f4c5eaf",
+      "image": "calling/mobile-messages-thread.png"
+    },
+    {
+      "name": "calling/new-call-keypad",
+      "toggles": {},
+      "hash": "0806711718e9a4f720c359c915d640fab49ff055177865120d53dea702a77298",
+      "image": "calling/new-call-keypad.png"
+    },
+    {
+      "name": "calling/new-call-team",
+      "toggles": {},
+      "hash": "08c6ed4f339879dcb8a93fe86fcfc37a29fdd4ef79d3ee6b2d84f39c0a5536a7",
+      "image": "calling/new-call-team.png"
+    },
+    {
+      "name": "calling/post-call",
+      "toggles": {},
+      "hash": "3743d18a8d8e58cfdd3b487d74498a889516cfebbd2ab5986cc102fb9cc06f91",
+      "image": "calling/post-call.png"
+    },
+    {
+      "name": "calling/settings-account",
+      "toggles": {},
+      "hash": "08e9f383398160b45e933c9979142bde4aa6b51d158ffb225e76a6824e05a137",
+      "image": "calling/settings-account.png"
+    },
+    {
+      "name": "calling/team-directory",
+      "toggles": {},
+      "hash": "b51ad35bd59155dec99f8587152d3d3e1165f0c0aae2b3fb18e1fea16a2610e8",
+      "image": "calling/team-directory.png"
+    },
+    {
+      "name": "calling/voicemail",
+      "toggles": {},
+      "hash": "5d9e417cfb67a76ba243670ca823a620c8de2b32f5b7526d50da15de759dbb71",
+      "image": "calling/voicemail.png"
+    },
+    {
+      "name": "calling/workspace",
+      "toggles": {},
+      "hash": "bbe88dbaf891e5ca6003ee09dfbf6a8e5587b21eb8205787159062a80dcb1add",
+      "image": "calling/workspace.png"
+    }
+  ]
+}
