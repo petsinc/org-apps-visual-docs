@@ -4,7 +4,7 @@
     {
       "name": "issue-detector/app",
       "toggles": {},
-      "hash": "7d6be0d077ed86ddbaefaae3b419a610e98c2ce7c975df1cf302622353db62ef",
+      "hash": "defb8ca466149f23bd899167c12e8969b87e58ec93e7b56b461d74a367d952c1",
       "image": "issue-detector/app.png"
     },
     {
