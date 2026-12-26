@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "shots": [
+    {
+      "name": "issue-detector/app",
+      "toggles": {},
+      "hash": "defb8ca466149f23bd899167c12e8969b87e58ec93e7b56b461d74a367d952c1",
+      "image": "issue-detector/app.png"
+    },
+    {
+      "name": "issue-detector/login",
+      "toggles": {},
+      "hash": "0a43038e26e974ae525adebc61f7c998fc82832e5b128046d947c8b0fe6711c7",
+      "image": "issue-detector/login.png"
+    }
+  ]
+}
